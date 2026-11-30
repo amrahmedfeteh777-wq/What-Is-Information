@@ -1,0 +1,17 @@
+/* Tablet */
+@media (max-width:900px){
+  .container{padding:0 1.25rem}
+  h1{font-size:1.75rem}.hero h1{font-size:2rem}
+}
+/* Mobile */
+@media (max-width:640px){
+  .grid-2{grid-template-columns:1fr}
+  .nav-toggle{display:inline-block}
+  #site-nav{display:none;width:100%;flex-direction:column}
+  #site-nav.open{display:flex}
+  .card{padding:1rem}
+  .btn{width:100%;text-align:center}
+  .btn-row{flex-direction:column}
+  .match-row select{width:100%}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
